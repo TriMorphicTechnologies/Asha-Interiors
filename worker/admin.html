@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Studio admin | Asha Interiors</title>
+<style>
+:root{--paper:#f7f6f1;--white:#fffefa;--ink:#222e26;--pine:#233a30;--line:#e2e2d8;--muted:#646e65;--accent:#a04e2d;--pale:#eaf0e8;--radius:14px;--rail:244px}
+*{box-sizing:border-box}
+body{background:var(--paper);margin:0;color:var(--ink);font:16px/1.45 Arial,Helvetica,sans-serif;-webkit-font-smoothing:antialiased}
+button,input,textarea,select{font:inherit;color:inherit}a{color:inherit;text-decoration:none}button,a,select{touch-action:manipulation}button,select{cursor:pointer}
+button{background:none;padding:0;border:0;text-align:inherit}button:disabled{cursor:default;opacity:.5}
+:focus-visible{outline:3px solid #c58150;outline-offset:3px}
+p,h1,h2,h3,dl,dd{margin:0}h1,h2,h3{font:400 42px/1.09 Georgia,serif;letter-spacing:-.035em}h2{font-size:26px}h3{font-size:22px}
+small,.muted{font-size:14px;color:var(--muted)}p{color:var(--muted);max-width:68ch}svg{display:block;flex:none}
+[hidden]{display:none!important}.ic{width:20px;height:20px;stroke:currentColor;fill:none;stroke-width:1.65;stroke-linecap:round;stroke-linejoin:round}
+.flex,.btn,.nav a,.outside,.metric .line,.toolbar,.fieldLine{display:flex;gap:10px;align-items:center}
+.split{justify-content:space-between}.wrap{flex-wrap:wrap}.left{justify-content:flex-start}.top{align-items:flex-start}
+.sidebar{background:var(--pine);color:#fffaf0;width:var(--rail);position:fixed;inset:0 auto 0 0;z-index:6;display:flex;flex-direction:column;padding:32px 18px 24px;overflow-y:auto}
+.wordmark{width:155px;display:block;margin:0 10px}.logo{width:100%;height:auto}.wordmark small{display:block;letter-spacing:.21em;text-transform:uppercase;font-size:11px;color:#c6d2c9;margin:16px 0 0 3px}
+.nav{display:grid;gap:4px;margin-top:22px}.nav a,.outside{min-height:45px;border-radius:8px;font-size:15px;color:#e1e7e0;padding:10px 14px;gap:14px}.nav a:hover,.outside:hover{background:#ffffff10}.nav a[aria-current=page]{background:#f6f3e8;color:var(--pine);font-weight:600}
+.nav .group{color:#adc2b5;font-size:11px;font-weight:600;text-transform:uppercase;letter-spacing:.16em;margin:21px 14px 6px}
+.outside{margin-top:auto;border-top:1px solid #ffffff26;border-radius:0;padding-top:20px}.mobile{display:none}.shade{display:none}
+main{margin-left:var(--rail);min-width:0}.inside{max-width:1500px;margin:auto;padding:38px clamp(24px,3.2vw,62px) 62px}
+header{margin-bottom:27px;min-height:74px}.sub{font-size:14px;color:var(--muted);margin-top:8px}.sub:empty{display:none}
+.btn,.square{border:1px solid #d4d9d0;background:var(--white);color:var(--pine);border-radius:8px;min-height:42px;font-size:14px;padding:10px 16px;justify-content:center;font-weight:500;white-space:nowrap}
+.btn{display:inline-flex}.btn:hover,.square:hover{background:#edf1e9}.square{display:inline-grid;place-items:center;width:42px;padding:0;flex:none}
+.primary{background:var(--pine);border-color:var(--pine);color:white}.primary:hover{background:#3f584c}.danger{color:#a03523}.btn.danger:hover{background:#fff1ed}.under{color:var(--accent);font-size:14px;text-decoration:underline;text-underline-offset:4px}
+select,input:not([type=checkbox]),textarea{border:1px solid #d3d8ce;background:#fffefa;border-radius:8px;padding:10px 13px;min-height:43px;max-width:100%;min-width:0}
+select{appearance:none;padding-right:36px;font-size:14px;background:#fffefa url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' fill='none' stroke='%23313c31' stroke-width='1.7'%3E%3Cpath d='M3 6l5 5 5-5'/%3E%3C/svg%3E") no-repeat right 11px center}
+input[type=checkbox]{accent-color:var(--pine);width:18px;height:18px}
+.panel,.metric,.photo,.lead,.slide{background:var(--white);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;min-width:0}
+.padded{padding:23px}.stack{display:grid;gap:20px;grid-template-columns:minmax(0,1fr)}.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:15px}
+.metric{display:block;padding:19px 20px;transition:border-color .2s}.metric:hover,.photo:hover{border-color:#9baea0}.metric .line{font-size:14px;color:#556358;justify-content:space-between}
+.metric b{font:400 43px/1 Georgia,serif;display:block;margin-top:12px;font-variant-numeric:lining-nums}
+.iconbox{display:grid;place-items:center;background:#e8eee6;border-radius:50%;width:35px;height:35px;color:#365641;flex:none}
+.metric:nth-child(2) .iconbox,.metric:nth-child(4) .iconbox{background:#f8eadd;color:#9c512e}
+.duo{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(260px,1fr);gap:20px}
+.chart{position:relative;height:185px;display:flex;align-items:stretch;gap:clamp(2px,.55vw,10px);margin:18px 0 0;background:repeating-linear-gradient(0deg,transparent,transparent 36px,#efeee8 36px,#efeee8 37px);border-bottom:1px solid var(--line)}
+.chart .bar{display:flex;align-items:end;justify-content:center;flex:1;position:relative;min-width:0}
+.bar i{width:100%;max-width:46px;background:#577564;border-radius:4px 4px 0 0;min-height:2px}
+.bar:hover i,.bar:focus i{background:#a45b37}.axis{display:flex;justify-content:space-between;font-size:13px;margin-top:9px;color:var(--muted)}
+.bars{margin-top:20px;display:grid;gap:15px;font-size:14px}.track{height:6px;background:#f0efe8;border-radius:6px;overflow:hidden;margin-top:6px}.track i{display:block;height:100%;background:#617e6a;border-radius:6px}
+.bars>div:nth-child(even) i{background:#bb7650}.bars .split span{overflow-wrap:anywhere}.bars b{font-weight:500;font-variant-numeric:tabular-nums}
+.empty{display:grid;justify-items:center;align-content:center;gap:12px;min-height:156px;padding:26px 15px;color:var(--muted);text-align:center}.empty .iconbox{width:44px;height:44px}
+.tabletop{padding:22px}.tablewrap{overflow:auto}table{border-collapse:collapse;width:100%;font-size:14px;text-align:left}td,th{padding:14px 20px;border-top:1px solid var(--line);vertical-align:middle;overflow-wrap:anywhere}th{font-size:13px;background:#f7f7f1;font-weight:500;color:var(--muted)}td small,.lead small{display:block;font-size:13px}td:first-child{font-variant-numeric:tabular-nums;min-width:114px}
+.badge{display:inline-flex;align-items:center;gap:6px;border-radius:5px;background:#eeefe9;color:#4c574e;padding:4px 9px;white-space:nowrap;font:500 13px/1.45 Arial;letter-spacing:0}.green{background:#e3efe5;color:#265034}.copper{background:#f7eade;color:#914721}
+.toolbar{justify-content:flex-start;flex-wrap:wrap}.toolbar input{flex:1;max-width:420px}.toolbar label{font-size:14px;color:var(--muted)}
+.pages{display:flex;align-items:center;gap:9px;font-size:14px;color:var(--muted)}.pages span{margin-right:auto}
+.lead{padding:22px}.lead h2{overflow-wrap:anywhere}.lead time{font-size:13px;color:var(--muted)}.leadlinks{margin-top:14px;flex-wrap:wrap}.leadlinks a{font-size:15px;display:flex;gap:7px;align-items:center;color:#305a41;text-decoration:underline;text-underline-offset:4px;overflow-wrap:anywhere}.leadlinks a span{min-width:0}
+.lead dl{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-block:18px;border-block:1px solid var(--line);padding-block:15px}.lead dt{font-size:13px;color:var(--muted);margin-bottom:4px}.lead dd{overflow-wrap:anywhere;white-space:pre-wrap;font-size:15px}.long{grid-column:1/-1}
+.album{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(242px,100%),1fr));gap:18px}.photo{position:relative}.photo img{display:block;width:100%;aspect-ratio:1.5;object-fit:cover}
+.photo .badge{position:absolute;top:12px;left:12px;background:var(--white);font-weight:600;box-shadow:0 2px 8px #0001}
+.photoinfo{padding:15px}.photoinfo h3,.slide h3{overflow-wrap:anywhere}.photoinfo .flex{margin-top:15px}.photoinfo .btn,.slide .btn{padding:8px 12px;min-height:40px}
+.slide{padding:15px;display:flex;align-items:center;gap:18px}.slide img{width:24%;max-width:240px;aspect-ratio:1.84;object-fit:cover;border-radius:8px}.grow{flex:1;min-width:0}
+.editgrid{display:grid;gap:18px;grid-template-columns:repeat(2,minmax(0,1fr))}
+label{display:block;font-size:14px;font-weight:500}label input:not([type=checkbox]),label select,label textarea{display:block;width:100%;margin-top:6px;font-weight:400;font-size:16px}
+.settings{max-width:920px}.settings p,.modal p{font-size:15px}.settings .panel h2{margin-bottom:9px}.settings .editgrid{margin-top:18px}.settings .check,.check{display:flex;align-items:center;gap:8px;cursor:pointer;min-height:32px}
+details{font-size:14px;margin-top:14px;color:var(--muted)}summary{cursor:pointer;color:var(--pine)}.template{background:var(--paper);padding:14px;margin-top:10px;border-radius:6px;white-space:pre-wrap;overflow-wrap:anywhere;user-select:all}
+dialog{color:inherit;width:min(540px,94vw);padding:0;max-height:90dvh;border:0;border-radius:16px;background:var(--white);overscroll-behavior:contain}
+dialog::backdrop{background:#121d18a8}body:has(dialog[open]){overflow:hidden}.modal{padding:24px;display:grid;gap:18px}.modal img{width:100%;height:190px;object-fit:contain;background:var(--paper);border-radius:8px}
+#toast{position:fixed;bottom:24px;left:50%;transform:translateX(-50%);padding:13px 22px;border-radius:8px;max-width:92vw;width:max-content;color:white;background:#213a2c;z-index:10;box-shadow:0 5px 20px #0002}
+#toast:empty,.error:empty{display:none}.error{color:#963a23;font-size:15px}.savebar{justify-content:flex-end;flex-wrap:wrap}.note{font-size:14px;color:var(--muted);line-height:1.6}
+@media(max-width:1130px){:root{--rail:206px}.sidebar{padding-inline:13px}.stats{gap:10px}.metric{padding:16px 14px}.metric .line{gap:5px}.padded{padding:19px}.slide{flex-wrap:wrap}td,th{padding-inline:14px}}
+@media(max-width:970px){main{margin-left:0}.sidebar{display:none;width:245px}.menuOpen .sidebar{display:flex}.menuOpen .shade{display:block;position:fixed;inset:0;background:#111a14aa;z-index:5}.mobile{display:flex;padding:13px 5%;background:var(--white);border-bottom:1px solid var(--line)}.wordmark{width:136px}.mobile .wordmark{width:118px;margin:0}.inside{padding-top:24px}.toolbar input{max-width:none}}
+@media(max-width:730px){.inside{padding:20px 4.8vw 45px}h1{font-size:35px}h2{font-size:24px}header{margin-bottom:20px}.stats,.lead dl{grid-template-columns:repeat(2,minmax(0,1fr))}.duo,.editgrid{grid-template-columns:minmax(0,1fr)}.metric b{font-size:36px}.metric .line{font-size:14px}.iconbox{width:28px;height:28px}.iconbox .ic{width:17px;height:17px}.stack,.duo{gap:14px}.slide img{width:100%;max-width:none}.slide{gap:12px}.slide .grow{flex-basis:100%}.slide .flex{width:100%}.slide .danger{margin-left:auto}.padded,.tabletop,.lead,.modal{padding:17px}.toolbar input{flex:1 1 100%}.toolbar select{flex:1}.btn{padding-inline:12px}.leadlinks{flex-direction:column;align-items:start}.leadlinks a{max-width:100%}.tablewrap{overflow:visible}table,tbody,td,tr{display:block}thead{display:none}tr{display:grid;grid-template-columns:1fr 1fr;border-top:1px solid var(--line);padding:13px 17px;gap:7px 12px}td{padding:0;border:0;min-width:0}td:nth-child(even){text-align:right}td:nth-child(3){grid-column:1/-1}td:nth-child(4){text-align:left}td:last-child{text-align:right}td:first-child small{display:inline;margin-left:5px}.lead .fieldLine{flex-wrap:wrap}.lead .top{align-items:flex-start}.lead time{display:block}.chart{height:148px}}
+@media(max-width:400px){.metric .iconbox{display:none}.stats{gap:8px}.metric{padding:15px 12px}.lead .top{flex-wrap:wrap}.tabletop h2{font-size:21px}}
+.mailActions{margin-top:15px;gap:10px}.settings #testResult{margin-bottom:0;overflow-wrap:anywhere}.settings .error{min-width:0;flex:1 1 270px}.settings .long{min-width:0}@media(max-width:520px){.mailActions .btn{flex:1 0 100%}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><!--LOGO--></svg>
+<div class="mobile flex split"><button class="square" id="menu" aria-label="Open menu" aria-expanded="false"></button><a href="/admin" class="wordmark"><svg viewBox="0 0 1352 376" class="logo" aria-label="Asha Interiors"><use href="#mark"/></svg></a><a class="square" id="mobileSite" aria-label="View website" href="/" target="_blank" rel="noopener"></a></div>
+<button id="shade" class="shade" aria-label="Close menu"></button>
+<aside class="sidebar"><a href="/admin" class="wordmark"><svg viewBox="0 0 1352 376" class="logo" aria-label="Asha Interiors"><use href="#mark"/></svg><small>Studio admin</small></a><nav class="nav" id="nav"></nav><a class="outside" id="open" href="/" target="_blank" rel="noopener">View website</a></aside>
+<main><div class="inside"><header class="flex split wrap"><div><h1 id="title">Overview</h1><div class="sub" id="subtitle"></div></div><div id="actions" class="flex wrap"></div></header>
+<section id="content" class="stack" aria-label="Studio workspace">Loading…</section></div></main>
+<dialog id="dialog" aria-labelledby="modalTitle"></dialog><div id="toast" role="status"></div>
+<script>
+/*ADMIN_JS*/
+</script>
+</body></html>

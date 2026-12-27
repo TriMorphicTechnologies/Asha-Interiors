@@ -1,0 +1,19 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": null,
+  "buildCommand": "npm run build",
+  "outputDirectory": "public",
+  "functions": {
+    "api/site.js": { "maxDuration": 60, "includeFiles": "dist/server/cloud.js" }
+  },
+  "rewrites": [
+    { "source": "/", "destination": "/api/site?_asha=home" },
+    { "source": "/index.html", "destination": "/api/site?_asha=home" },
+    { "source": "/admin", "destination": "/api/site?_asha=admin" },
+    { "source": "/quotations", "destination": "/api/site?_asha=quotations" },
+    { "source": "/api/activity", "destination": "/api/site?_asha=api/activity" },
+    { "source": "/api/quotations", "destination": "/api/site?_asha=api/quotations" },
+    { "source": "/api/admin/:action", "destination": "/api/site?_asha=api/admin/:action" },
+    { "source": "/media/:file", "destination": "/api/site?_asha=media/:file" }
+  ]
+}
